@@ -2,11 +2,11 @@
 # Service: inventory-service
 # Owner: team-fulfillment
 # Image: registry.sg-vul-app.example/inventory-service
-FROM amazoncorretto:21.0.5-al2023 AS build
+FROM amazoncorretto:21.0.8-al2023 AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
-FROM amazoncorretto:21.0.5-al2023
+FROM amazoncorretto:21.0.8-al2023
 WORKDIR /opt/app
 COPY --from=build /src/target/inventory-service.jar /opt/app/inventory-service.jar
 USER 10001
