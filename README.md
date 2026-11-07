@@ -4,6 +4,7 @@ Inventory service: a service in the fictional sg-vul-app platform (Sourcegraph d
 
 - Owner: `team-fulfillment`
 - Version: 4.2.0
+- Release branch: `release/4.1`
 
 ## Build
 
